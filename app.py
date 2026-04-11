@@ -69,12 +69,11 @@ ft2, fe2, os2, st2 = calc_metrics(r2, setpoint, duration)
 # ─────────────────────────────────────────
 st.markdown("### 📊 Performance Comparison")
 
-col1, col2, col3, col4, col5 = st.columns(5)
-col1.markdown("**Metric**")
-col2.markdown("**Sim 1**")
-col3.markdown("**Sim 2**")
-col4.markdown("**Better**")
-
+c1, c2, c3, c4 = st.columns([2, 1, 1, 1])
+c1.markdown("**Metric**")
+c2.markdown("**Sim 1**")
+c3.markdown("**Sim 2**")
+c4.markdown("**Better**")
 def winner(v1, v2, lower_is_better=True):
     if lower_is_better:
         return "Sim 1 ✅" if v1 <= v2 else "Sim 2 ✅"
